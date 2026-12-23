@@ -1,8 +1,8 @@
 {
   "created": "2026-05-23 16:00",
-  "last_run": "2026-12-22 18:54 ET",
-  "last_run_date": "2026-12-22",
-  "run_count": 138,
+  "last_run": "2026-12-23 18:47 ET",
+  "last_run_date": "2026-12-23",
+  "run_count": 139,
   "strategies": {
     "S1_TQQQ_SOXL_20d_5d": {
       "name": "TQQQ+SOXL 20d mom, 5d check",
@@ -16,9 +16,9 @@
       "holding": "TQQQ",
       "entry_price": 52.08000183105469,
       "entry_date": "2026-12-22",
-      "equity": 697.7395788398583,
+      "equity": 719.711399945836,
       "shares": 13.397456879961252,
-      "days_since_check": 0,
+      "days_since_check": 1,
       "trades": [
         {
           "date": "2026-05-26",
@@ -670,6 +670,10 @@
         {
           "date": "2026-12-22",
           "equity": 697.74
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 719.71
         }
       ]
     },
@@ -687,7 +691,7 @@
       "entry_date": null,
       "equity": 577.6440763582708,
       "shares": 0,
-      "days_since_check": 5,
+      "days_since_check": 6,
       "trades": [
         {
           "date": "2026-05-26",
@@ -1287,6 +1291,10 @@
         {
           "date": "2026-12-22",
           "equity": 577.64
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 577.64
         }
       ]
     },
@@ -1304,7 +1312,7 @@
       "entry_date": null,
       "equity": 613.4657194686802,
       "shares": 0,
-      "days_since_check": 5,
+      "days_since_check": 6,
       "trades": [
         {
           "date": "2026-05-26",
@@ -1918,6 +1926,10 @@
         },
         {
           "date": "2026-12-22",
+          "equity": 613.47
+        },
+        {
+          "date": "2026-12-23",
           "equity": 613.47
         }
       ]
@@ -2800,6 +2812,10 @@
         {
           "date": "2026-12-22",
           "equity": 1057.22
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 1057.22
         }
       ]
     },
@@ -2809,9 +2825,9 @@
       "holding": "QQQ",
       "entry_price": 688.1699829101562,
       "entry_date": "2026-11-12",
-      "equity": 804.5250580748126,
+      "equity": 814.227120400153,
       "shares": 1.2022371152283557,
-      "days_in_trade": 10,
+      "days_in_trade": 11,
       "trades": [
         {
           "date": "2026-05-26",
@@ -3433,6 +3449,10 @@
         {
           "date": "2026-12-22",
           "equity": 804.53
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 814.23
         }
       ]
     },
@@ -3448,9 +3468,9 @@
       "holding": "UPRO",
       "entry_price": 121.76000213623047,
       "entry_date": "2026-12-22",
-      "equity": 1098.4933924975192,
+      "equity": 1120.0554694648347,
       "shares": 9.021791830033612,
-      "days_since_check": 0,
+      "days_since_check": 1,
       "trades": [
         {
           "date": "2026-05-26",
@@ -4102,6 +4122,10 @@
         {
           "date": "2026-12-22",
           "equity": 1098.49
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 1120.06
         }
       ]
     },
@@ -4118,9 +4142,9 @@
       "holding": "ERX",
       "entry_price": 101.62999725341797,
       "entry_date": "2026-12-08",
-      "equity": 293.2400793515793,
+      "equity": 294.9250139920608,
       "shares": 3.008824975438548,
-      "days_since_check": 4,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -4832,6 +4856,10 @@
         {
           "date": "2026-12-22",
           "equity": 293.24
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 294.93
         }
       ]
     },
@@ -4849,7 +4877,7 @@
       "entry_date": null,
       "equity": 273.8210878676303,
       "shares": 0,
-      "days_since_check": 4,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -5539,6 +5567,10 @@
         {
           "date": "2026-12-22",
           "equity": 273.82
+        },
+        {
+          "date": "2026-12-23",
+          "equity": 273.82
         }
       ]
     }
@@ -6095,6 +6127,10 @@
     {
       "date": "2026-12-22",
       "total_equity": 5416.15
+    },
+    {
+      "date": "2026-12-23",
+      "total_equity": 5471.07
     }
   ]
 }
