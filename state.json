@@ -1,8 +1,8 @@
 {
   "created": "2026-05-23 16:00",
-  "last_run": "2026-12-30 19:33 ET",
-  "last_run_date": "2026-12-30",
-  "run_count": 143,
+  "last_run": "2026-12-31 19:50 ET",
+  "last_run_date": "2026-12-31",
+  "run_count": 144,
   "strategies": {
     "S1_TQQQ_SOXL_20d_5d": {
       "name": "TQQQ+SOXL 20d mom, 5d check",
@@ -13,12 +13,12 @@
       ],
       "mom_period": 20,
       "check_interval": 5,
-      "holding": "TQQQ",
-      "entry_price": 52.08000183105469,
-      "entry_date": "2026-12-22",
-      "equity": 694.2562114310127,
-      "shares": 13.397456879961252,
-      "days_since_check": 4,
+      "holding": null,
+      "entry_price": 0,
+      "entry_date": null,
+      "equity": 670.5427066206123,
+      "shares": 0,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -116,6 +116,14 @@
           "ticker": "TQQQ",
           "price": 52.08,
           "equity": 697.74
+        },
+        {
+          "date": "2026-12-31",
+          "action": "SELL",
+          "ticker": "TQQQ",
+          "price": 50.05,
+          "pnl_pct": -3.9,
+          "equity": 670.54
         }
       ],
       "history": [
@@ -690,6 +698,10 @@
         {
           "date": "2026-12-30",
           "equity": 694.26
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 670.54
         }
       ]
     },
@@ -707,7 +719,7 @@
       "entry_date": null,
       "equity": 577.6440763582708,
       "shares": 0,
-      "days_since_check": 9,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -1327,6 +1339,10 @@
         {
           "date": "2026-12-30",
           "equity": 577.64
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 577.64
         }
       ]
     },
@@ -1344,7 +1360,7 @@
       "entry_date": null,
       "equity": 613.4657194686802,
       "shares": 0,
-      "days_since_check": 9,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -1979,6 +1995,10 @@
         {
           "date": "2026-12-30",
           "equity": 613.47
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 613.47
         }
       ]
     },
@@ -1988,9 +2008,9 @@
       "holding": "SPY",
       "entry_price": 736.27001953125,
       "entry_date": "2026-12-29",
-      "equity": 1047.6546138561177,
+      "equity": 1038.751951440484,
       "shares": 1.4359104657145085,
-      "days_in_trade": 1,
+      "days_in_trade": 2,
       "trades": [
         {
           "date": "2026-06-08",
@@ -2887,6 +2907,10 @@
         {
           "date": "2026-12-30",
           "equity": 1047.65
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 1038.75
         }
       ]
     },
@@ -2896,9 +2920,9 @@
       "holding": "QQQ",
       "entry_price": 688.1699829101562,
       "entry_date": "2026-11-12",
-      "equity": 805.0540453406622,
+      "equity": 796.5061570622839,
       "shares": 1.2022371152283557,
-      "days_in_trade": 14,
+      "days_in_trade": 15,
       "trades": [
         {
           "date": "2026-05-26",
@@ -3540,6 +3564,10 @@
         {
           "date": "2026-12-30",
           "equity": 805.05
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 796.51
         }
       ]
     },
@@ -3552,12 +3580,12 @@
       ],
       "mom_period": 20,
       "check_interval": 5,
-      "holding": "UPRO",
-      "entry_price": 121.76000213623047,
-      "entry_date": "2026-12-22",
-      "equity": 1095.0650675503884,
-      "shares": 9.021791830033612,
-      "days_since_check": 4,
+      "holding": null,
+      "entry_price": 0,
+      "entry_date": null,
+      "equity": 1064.4811987530393,
+      "shares": 0,
+      "days_since_check": 0,
       "trades": [
         {
           "date": "2026-05-26",
@@ -3655,6 +3683,14 @@
           "ticker": "UPRO",
           "price": 121.76,
           "equity": 1098.49
+        },
+        {
+          "date": "2026-12-31",
+          "action": "SELL",
+          "ticker": "UPRO",
+          "price": 117.99,
+          "pnl_pct": -3.1,
+          "equity": 1064.48
         }
       ],
       "history": [
@@ -4229,6 +4265,10 @@
         {
           "date": "2026-12-30",
           "equity": 1095.07
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 1064.48
         }
       ]
     },
@@ -4245,9 +4285,9 @@
       "holding": "ERX",
       "entry_price": 101.62999725341797,
       "entry_date": "2026-12-08",
-      "equity": 304.13203402665147,
+      "equity": 304.88424027051116,
       "shares": 3.008824975438548,
-      "days_since_check": 3,
+      "days_since_check": 4,
       "trades": [
         {
           "date": "2026-05-26",
@@ -4979,6 +5019,10 @@
         {
           "date": "2026-12-30",
           "equity": 304.13
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 304.88
         }
       ]
     },
@@ -4996,7 +5040,7 @@
       "entry_date": null,
       "equity": 273.8210878676303,
       "shares": 0,
-      "days_since_check": 3,
+      "days_since_check": 4,
       "trades": [
         {
           "date": "2026-05-26",
@@ -5706,6 +5750,10 @@
         {
           "date": "2026-12-30",
           "equity": 273.82
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 273.82
         }
       ]
     }
@@ -6282,6 +6330,10 @@
     {
       "date": "2026-12-30",
       "total_equity": 5411.09
+    },
+    {
+      "date": "2026-12-31",
+      "total_equity": 5340.1
     }
   ]
 }
